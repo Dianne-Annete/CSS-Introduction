@@ -1,0 +1,43 @@
+.p{
+    margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.5;
+    color: aqua;
+    background-color: blanchedalmond;
+}
+header {
+    background-color: bisque;
+    padding: 1rem 0;
+}
+.container{
+    width: auto;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.btn{
+    display: inline-block;
+    background-color: gray;
+    color: azure;
+    padding: 0.8rem 1.5rem;
+    text-decoration: black;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+    margin-top: 1rem;
+    box-shadow: 0px 5px 5px rgb(0, 0, 0);
+}
+
+.btn:hover{
+    background-color: rgb(154, 139, 139);
+    color: black;
+    box-shadow: 0 5px 5px black;
+}
